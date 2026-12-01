@@ -1215,8 +1215,8 @@
     "media": {
       "title": {
         "english": "Re:ZERO -Starting Life in Another World- OVAs",
-        "native": "Re:ゼロから始める異世界生活 OVAs",
-        "userPreferred": "Re:Zero kara Hajimeru Isekai Seikatsu OVAs"
+        "native": "Re:ゼロから始める異世界生活 OVA",
+        "userPreferred": "Re:Zero kara Hajimeru Isekai Seikatsu OVA"
       },
       "coverImage": {
         "color": "#50aee4",
@@ -1741,7 +1741,7 @@
     "progress": 13,
     "media": {
       "title": {
-        "english": "LAID-BACK CAMP SEASON2",
+        "english": "Laid-Back Camp Season 2",
         "native": "ゆるキャン△ SEASON２",
         "userPreferred": "Yuru Camp△ SEASON 2"
       },
