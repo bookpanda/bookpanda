@@ -1,22 +1,22 @@
 <h1 align="center"> Hi 👋 I'm Idhibhat </h1>
 
 I'm a software engineer with a growing passion for **systems research**, infrastructure, and building tools that scale.  
-Looking for internships/research opportunities systems engineering.
+Looking for internships and research opportunities in memory disaggregation in datacenters.
 
 ## 🌱 A little about me
 
 - 🎓 MSc Computer Science @ [EPFL](https://www.epfl.ch/schools/ic/)
 - 💼 Software Engineer Intern @ [Agoda](https://www.agoda.com/)
-- 🔬 Doing research on datacenter design 
-- 🗣️ 🇬🇧 🇯🇵 🇹🇭, learning 🇩🇪
+- 🔬 Doing research on HW-SW co-design and runtimes for memory disaggregation
+- 🗣️ 🇬🇧 🇯🇵 🇹🇭, learning 🇫🇷 
 
 For work experience, see my [resume](https://drive.google.com/file/d/1XgbYMgG7tpFdXE8JW8BoRq99pAd-xu0B/view)
 
 ## ⚒️ Interests and Technologies
 
-- **Core Topics**: low-latency systems, datacenter software
-- **Programming Languages**: C++, C, Rust, Python, Go, TypeScript, SQL
-- **Systems**: QEMU, linux performance tools, CloudLab
+- **Core Topics**: cache coherence, memory consistency, memory disaggregation
+- **Programming Languages**: C++, C, Python, Go, TypeScript/JavaScript, Java, SQL
+- **Systems**: QEMU, CXL, bpftrace, CloudLab
 
 ## 🗂️ Notable Projects
 
